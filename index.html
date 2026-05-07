@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Akash Varma – Full Stack Developer with 3+ years of experience in MERN & MEAN stacks, cloud architecture, and AI-powered web applications." />
+  <meta name="keywords" content="Akash Varma, Full Stack Developer, MERN Stack, React.js, Node.js, MongoDB, TypeScript, Portfolio" />
+  <meta name="author" content="Akash Varma" />
+  <meta property="og:title" content="Akash Varma | Full Stack Developer" />
+  <meta property="og:description" content="Full Stack Developer specializing in MERN & MEAN Stacks with 3+ years of experience." />
+  <meta property="og:type" content="website" />
+  <title>Akash Varma | Full Stack Developer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- ══════════════ LOADER ══════════════ -->
+  <div id="loader">
+    <div class="loader-content">
+      <div class="loader-logo">AV</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ══════════════ CURSOR ══════════════ -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-outline"></div>
+
+  <!-- ══════════════ NAVBAR ══════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>AV<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home"         class="nav-link active">Home</a></li>
+        <li><a href="#about"        class="nav-link">About</a></li>
+        <li><a href="#skills"       class="nav-link">Skills</a></li>
+        <li><a href="#projects"     class="nav-link">Projects</a></li>
+        <li><a href="#experience"   class="nav-link">Experience</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#contact"      class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <i class="fas fa-sun" id="themeIcon"></i>
+        </button>
+        <a href="#contact" class="btn btn-primary nav-cta">Hire Me</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══════════════ HERO ══════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-particles" id="particles"></div>
+      <div class="hero-grid"></div>
+    </div>
+
+    <div class="hero-container">
+      <!-- Left: Content -->
+      <div class="hero-content" data-aos="fade-up" data-aos-duration="900">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Software Engineer · Mindbowser Inc
+        </div>
+
+        <h1 class="hero-name">
+          Hi, I'm <span class="gradient-text">Akash</span><br />
+          <span class="hero-last">Varma</span>
+        </h1>
+
+        <div class="hero-role">
+          <span class="role-prefix">I'm a </span>
+          <span class="typed-text" id="typedText"></span>
+          <span class="typed-cursor">|</span>
+        </div>
+
+        <p class="hero-tagline">
+          Building scalable healthcare platforms &amp; enterprise web apps<br />
+          <strong>with clean engineering and real-world impact.</strong>
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary btn-lg">
+            <i class="fas fa-rocket"></i> View My Work
+          </a>
+          <a href="#contact" class="btn btn-outline btn-lg">
+            <i class="fas fa-paper-plane"></i> Get In Touch
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number" id="exp-hero">4+</span>
+            <span class="stat-label">Years Exp.</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number">5+</span>
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number">98%</span>
+            <span class="stat-label">On-Time</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Avatar Visual -->
+      <div class="hero-visual" data-aos="fade-left" data-aos-duration="900" data-aos-delay="200">
+        <div class="hero-avatar-wrap">
+          <div class="avatar-ring ring-1"></div>
+          <div class="avatar-ring ring-2"></div>
+          <div class="avatar-ring ring-3"></div>
+          <div class="avatar-placeholder"><span>AV</span></div>
+          <div class="floating-tag tag-1"><i class="fab fa-react"></i> React.js</div>
+          <div class="floating-tag tag-2"><i class="fab fa-node-js"></i> Node.js</div>
+          <div class="floating-tag tag-3"><i class="fas fa-heartbeat"></i> FHIR R4</div>
+          <div class="floating-tag tag-4"><i class="fas fa-cloud"></i> AWS / Azure</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- ══════════════ ABOUT ══════════════ -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Who I Am</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+        <p class="section-subtitle">Passionate about building impactful digital experiences</p>
+      </div>
+
+      <div class="about-grid">
+        <!-- Left: card -->
+        <div class="about-visual" data-aos="fade-right" data-aos-duration="800">
+          <div class="about-card glass-card">
+            <div class="about-avatar">
+              <div class="avatar-initials">AV</div>
+              <div class="avatar-status">
+                <span class="status-dot"></span> Open to Work
+              </div>
+            </div>
+            <div class="about-meta">
+              <div class="meta-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Pune, Maharashtra, India</span>
+              </div>
+              <div class="meta-item">
+                <i class="fas fa-briefcase"></i>
+                <span>Software Engineer · Mindbowser Inc</span>
+              </div>
+              <div class="meta-item">
+                <i class="fas fa-graduation-cap"></i>
+                <span>MCA Graduate · Full Stack Developer</span>
+              </div>
+              <div class="meta-item">
+                <i class="fas fa-language"></i>
+                <span>English · Hindi · Marathi</span>
+              </div>
+            </div>
+            <div class="about-social">
+              <a href="https://www.linkedin.com/in/akash-varma-628698213/" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+                <i class="fab fa-linkedin-in"></i>
+              </a>
+              <a href="mailto:akashvvarma@gmail.com" class="social-link" aria-label="Email">
+                <i class="fas fa-envelope"></i>
+              </a>
+              <a href="tel:+919175548071" class="social-link" aria-label="Phone">
+                <i class="fas fa-phone"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: text -->
+        <div class="about-content" data-aos="fade-left" data-aos-duration="800">
+          <h3 class="about-greeting">Hello! I'm Akash 👋</h3>
+          <p class="about-text">
+            I'm a <strong>Full Stack Developer</strong> with over <strong><span id="exp-about">4</span> years of professional experience</strong> across MERN &amp; MEAN stacks — React.js, Angular, Node.js, Express.js, and MongoDB — delivering production-grade applications in the healthcare and enterprise domains.
+          </p>
+          <p class="about-text">
+            Skilled in building end-to-end systems with a strong focus on <strong>performance, scalability, and clean architecture</strong>. Experienced in healthcare interoperability standards including <strong>FHIR R4, HL7, and Epic EHR integrations</strong>, as well as cloud deployments on AWS and Azure.
+          </p>
+          <p class="about-text">
+            Known for <strong>clean, maintainable code</strong> and engineering solutions that deliver measurable business impact. Currently a <strong>Software Engineer at Mindbowser Inc</strong>, Pune — building FHIR-compliant healthcare platforms and deep Epic integrations.
+          </p>
+
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <div class="highlight-icon"><i class="fas fa-code"></i></div>
+              <div>
+                <strong>Clean Code</strong>
+                <span>Maintainable &amp; scalable</span>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon"><i class="fas fa-heartbeat"></i></div>
+              <div>
+                <strong>Healthcare Tech</strong>
+                <span>FHIR R4 &amp; Epic EHR</span>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon"><i class="fas fa-clock"></i></div>
+              <div>
+                <strong>On-Time Delivery</strong>
+                <span>98% delivery rate</span>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon"><i class="fas fa-cloud"></i></div>
+              <div>
+                <strong>Cloud &amp; DevOps</strong>
+                <span>AWS, Azure, Docker</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-actions">
+            <a href="#contact" class="btn btn-primary">Let's Work Together</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ SKILLS ══════════════ -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+        <p class="section-subtitle">A broad toolkit built through real-world project delivery</p>
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="skill-category glass-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="category-header">
+            <div class="category-icon frontend-icon"><i class="fas fa-palette"></i></div>
+            <h3>Frontend</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag"><i class="fab fa-js"></i> JavaScript</span>
+            <span class="skill-tag"><i class="fas fa-code"></i> TypeScript</span>
+            <span class="skill-tag"><i class="fab fa-react"></i> React.js</span>
+            <span class="skill-tag">Angular</span>
+            <span class="skill-tag">AngularJS</span>
+            <span class="skill-tag">Redux Toolkit</span>
+            <span class="skill-tag">MUI</span>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="category-header">
+            <div class="category-icon backend-icon"><i class="fas fa-server"></i></div>
+            <h3>Backend</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag"><i class="fab fa-node-js"></i> Node.js</span>
+            <span class="skill-tag">Express.js</span>
+            <span class="skill-tag"><i class="fab fa-python"></i> Django REST</span>
+            <span class="skill-tag">REST APIs</span>
+            <span class="skill-tag">Axios</span>
+            <span class="skill-tag"><i class="fas fa-heartbeat"></i> FHIR R4</span>
+            <span class="skill-tag">HL7 Standards</span>
+            <span class="skill-tag">Epic EHR</span>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="category-header">
+            <div class="category-icon db-icon"><i class="fas fa-database"></i></div>
+            <h3>Database</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">MongoDB</span>
+            <span class="skill-tag">Mongoose</span>
+            <span class="skill-tag">NoSQL</span>
+            <span class="skill-tag">MySQL</span>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="category-header">
+            <div class="category-icon cloud-icon"><i class="fas fa-cloud"></i></div>
+            <h3>Cloud &amp; DevOps</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag"><i class="fab fa-aws"></i> AWS Lambda</span>
+            <span class="skill-tag">API Gateway</span>
+            <span class="skill-tag"><i class="fab fa-aws"></i> S3</span>
+            <span class="skill-tag"><i class="fab fa-docker"></i> Docker</span>
+            <span class="skill-tag">Azure AI</span>
+            <span class="skill-tag">EventBridge</span>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="category-header">
+            <div class="category-icon ai-icon"><i class="fas fa-robot"></i></div>
+            <h3>AI &amp; Healthcare Tech</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag"><i class="fas fa-brain"></i> GPT-4 API</span>
+            <span class="skill-tag">Azure OpenAI</span>
+            <span class="skill-tag">LLM APIs</span>
+            <span class="skill-tag">AI Chatbots</span>
+            <span class="skill-tag">PDF Intelligence</span>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card" data-aos="fade-up" data-aos-delay="500">
+          <div class="category-header">
+            <div class="category-icon tools-icon"><i class="fas fa-tools"></i></div>
+            <h3>Tools</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag"><i class="fab fa-git-alt"></i> Git</span>
+            <span class="skill-tag"><i class="fab fa-github"></i> GitHub</span>
+            <span class="skill-tag">Postman</span>
+            <span class="skill-tag">VS Code</span>
+            <span class="skill-tag">Stripe</span>
+            <span class="skill-tag">Socket.io</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Proficiency Bars -->
+      <div class="proficiency-section" data-aos="fade-up" data-aos-delay="100">
+        <h3 class="proficiency-title">Core Proficiencies</h3>
+        <div class="proficiency-grid">
+          <div class="proficiency-item">
+            <div class="proficiency-label">
+              <span>React.js / TypeScript</span><span>90%</span>
+            </div>
+            <div class="proficiency-bar"><div class="proficiency-fill" data-width="90"></div></div>
+          </div>
+          <div class="proficiency-item">
+            <div class="proficiency-label">
+              <span>Node.js / Express.js</span><span>88%</span>
+            </div>
+            <div class="proficiency-bar"><div class="proficiency-fill" data-width="88"></div></div>
+          </div>
+          <div class="proficiency-item">
+            <div class="proficiency-label">
+              <span>MongoDB / Mongoose</span><span>85%</span>
+            </div>
+            <div class="proficiency-bar"><div class="proficiency-fill" data-width="85"></div></div>
+          </div>
+          <div class="proficiency-item">
+            <div class="proficiency-label">
+              <span>REST APIs / Axios</span><span>87%</span>
+            </div>
+            <div class="proficiency-bar"><div class="proficiency-fill" data-width="87"></div></div>
+          </div>
+          <div class="proficiency-item">
+            <div class="proficiency-label">
+              <span>Angular / Redux Toolkit</span><span>80%</span>
+            </div>
+            <div class="proficiency-bar"><div class="proficiency-fill" data-width="80"></div></div>
+          </div>
+          <div class="proficiency-item">
+            <div class="proficiency-label">
+              <span>FHIR R4 / HL7 / Epic EHR</span><span>75%</span>
+            </div>
+            <div class="proficiency-bar"><div class="proficiency-fill" data-width="75"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ PROJECTS ══════════════ -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">What I've Built</span>
+        <h2 class="section-title">Key <span class="gradient-text">Projects</span></h2>
+        <p class="section-subtitle">Real-world solutions delivering measurable impact</p>
+      </div>
+
+      <div class="projects-filter" data-aos="fade-up" data-aos-delay="100">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+        <button class="filter-btn" data-filter="ai">AI Powered</button>
+        <button class="filter-btn" data-filter="healthtech">HealthTech</button>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- 01 Adtrak -->
+        <div class="project-card glass-card" data-category="fullstack" data-aos="fade-up" data-aos-delay="0">
+          <div class="project-header">
+            <div class="project-icon adtrak-icon"><i class="fas fa-map-marked-alt"></i></div>
+            <div class="project-role-badge fullstack">Full Stack</div>
+          </div>
+          <h3 class="project-title">Adtrak — Location Tracking Platform</h3>
+          <p class="project-desc">
+            Full-stack real-time location tracking system with live &amp; historical GPS tracking, incident reporting, and a role-based admin dashboard to manage users, handlers, and permissions across teams.
+          </p>
+          <div class="project-tech">
+            <span>React.js</span><span>Node.js</span><span>MongoDB</span>
+            <span>Express</span><span>Maps API</span>
+          </div>
+          <div class="project-links">
+            <div class="project-scale"><i class="fas fa-location-dot"></i> Live GPS Tracking</div>
+            <div class="project-scale"><i class="fas fa-shield-halved"></i> Role-Based Access</div>
+          </div>
+        </div>
+
+        <!-- 02 LIAISE -->
+        <div class="project-card glass-card" data-category="fullstack" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-header">
+            <div class="project-icon liaise-icon"><i class="fas fa-handshake"></i></div>
+            <div class="project-role-badge fullstack">MERN + Flutter</div>
+          </div>
+          <h3 class="project-title">LIAISE — Matchmaking App</h3>
+          <p class="project-desc">
+            Sophisticated matchmaking platform connecting people based on shared ideologies. Features proximity-based discovery, rich media sharing (images, PDFs, audio, video), in-app messaging, and an Instagram-style popularity ranking system.
+          </p>
+          <div class="project-tech">
+            <span>React.js</span><span>Node.js</span><span>MongoDB</span>
+            <span>Flutter</span><span>Socket.io</span>
+          </div>
+          <div class="project-links">
+            <div class="project-scale"><i class="fas fa-mobile-screen-button"></i> Cross-Platform</div>
+            <div class="project-scale"><i class="fas fa-comments"></i> Real-Time Chat</div>
+          </div>
+        </div>
+
+        <!-- 03 Patient Portal GPT-4 -->
+        <div class="project-card glass-card" data-category="ai" data-aos="fade-up" data-aos-delay="200">
+          <div class="project-header">
+            <div class="project-icon portal-icon"><i class="fas fa-brain"></i></div>
+            <div class="project-role-badge ai-badge">AI Powered</div>
+          </div>
+          <h3 class="project-title">Patient Portal — GPT-4 Healthcare</h3>
+          <p class="project-desc">
+            GPT-4-powered healthcare portal serving the Australian market. AI-driven medication assistance, nearby pharmacy discovery, symptom lookup, pricing with discounts, and an intelligent assistant to navigate the app.
+          </p>
+          <div class="project-tech">
+            <span>React.js</span><span>GPT-4 API</span><span>Node.js</span><span>REST API</span>
+          </div>
+          <div class="project-links">
+            <div class="project-scale"><i class="fas fa-robot"></i> GPT-4 Integration</div>
+            <div class="project-scale"><i class="fas fa-globe"></i> Australia Market</div>
+          </div>
+        </div>
+
+        <!-- 04 Treatment Builder -->
+        <div class="project-card glass-card" data-category="fullstack" data-aos="fade-up" data-aos-delay="300">
+          <div class="project-header">
+            <div class="project-icon treatment-icon"><i class="fas fa-spa"></i></div>
+            <div class="project-role-badge fullstack">Full Stack · SaaS</div>
+          </div>
+          <h3 class="project-title">Treatment Builder — Aesthetic SaaS</h3>
+          <p class="project-desc">
+            Customizable aesthetic treatment planning SaaS for clinics. Patients select facial/body concerns interactively; a dynamic algorithm matches them to ideal packages. Multi-tenant architecture lets each clinic configure its own version.
+          </p>
+          <div class="project-tech">
+            <span>React.js</span><span>Node.js</span><span>MongoDB</span><span>Express</span>
+          </div>
+          <div class="project-links">
+            <div class="project-scale"><i class="fas fa-building"></i> Multi-Tenant</div>
+            <div class="project-scale"><i class="fas fa-sliders"></i> Dynamic Algorithm</div>
+          </div>
+        </div>
+
+        <!-- 05 Medical Reconciliation -->
+        <div class="project-card glass-card" data-category="healthtech" data-aos="fade-up" data-aos-delay="400">
+          <div class="project-header">
+            <div class="project-icon ehr-icon"><i class="fas fa-hospital-user"></i></div>
+            <div class="project-role-badge healthtech-badge">HealthTech</div>
+          </div>
+          <h3 class="project-title">Medical Reconciliation — Epic EHR</h3>
+          <p class="project-desc">
+            Full-stack healthcare application integrating with Epic EHR systems for seamless medical reconciliation. HIPAA-compliant architecture, clinical workflow automation, and smooth cross-system data synchronization between React.js and Django REST Framework.
+          </p>
+          <div class="project-tech">
+            <span>React.js</span><span>Django REST</span><span>Epic EHR</span>
+            <span>Python</span><span>PostgreSQL</span>
+          </div>
+          <div class="project-links">
+            <div class="project-scale"><i class="fas fa-shield-halved"></i> HIPAA Compliant</div>
+            <div class="project-scale"><i class="fas fa-sync-alt"></i> EHR Integration</div>
+          </div>
+        </div>
+
+        <!-- 06 HSM AI Estimation Tool -->
+        <div class="project-card glass-card" data-category="ai" data-aos="fade-up" data-aos-delay="0">
+          <div class="project-header">
+            <div class="project-icon hsm-icon"><i class="fas fa-building-columns"></i></div>
+            <div class="project-role-badge ai-badge">AI · SaaS</div>
+          </div>
+          <h3 class="project-title">HSM AI Estimation Tool</h3>
+          <p class="project-desc">
+            SaaS platform powered by a trained AI model that analyses building floor plans to automatically calculate door counts, types, and applicable materials. Compresses weeks or months of manual estimation work into seconds, with the architecture designed to extend beyond doors to all building components over time.
+          </p>
+          <div class="project-tech">
+            <span>Angular</span><span>Django REST</span><span>MySQL</span><span>AI Model</span>
+          </div>
+          <div class="project-links">
+            <div class="project-scale"><i class="fas fa-robot"></i> AI-Powered Estimation</div>
+            <div class="project-scale"><i class="fas fa-building"></i> Floor Structure Analysis</div>
+          </div>
+        </div>
+
+        <!-- 07 AI-Driven Health Document Analysis -->
+        <div class="project-card glass-card" data-category="healthtech" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-header">
+            <div class="project-icon health-docs-icon"><i class="fas fa-file-waveform"></i></div>
+            <div class="project-role-badge healthtech-badge">HealthTech · AI</div>
+          </div>
+          <h3 class="project-title">AI-Driven Health Document Analysis</h3>
+          <p class="project-desc">
+            AI-powered system that digitises physician handwriting and received faxes using Azure OpenAI and PDF reader services. Converts unstructured clinical text into structured, encrypted digital records accessible at scale. Features iFax/sFax integration with a flexible adapter layer for future providers. Migrated from AWS to Azure for cost optimisation.
+          </p>
+          <div class="project-tech">
+            <span>React.js</span><span>Django REST</span><span>MySQL</span>
+            <span>Azure AI</span><span>OpenAI</span><span>iFax/sFax</span>
+          </div>
+          <div class="project-links">
+            <div class="project-scale"><i class="fas fa-brain"></i> LLM Document Recognition</div>
+            <div class="project-scale"><i class="fas fa-lock"></i> Encrypted Health Data</div>
+          </div>
+        </div>
+
+        <!-- 08 ICT Group -->
+        <div class="project-card glass-card" data-category="fullstack" data-aos="fade-up" data-aos-delay="200">
+          <div class="project-header">
+            <div class="project-icon ict-icon"><i class="fas fa-cloud-bolt"></i></div>
+            <div class="project-role-badge fullstack">Serverless · AWS</div>
+          </div>
+          <h3 class="project-title">ICT Group — Serverless Platform</h3>
+          <p class="project-desc">
+            Built on a fully serverless AWS-native architecture using API Gateway, Lambda functions, EventBridge for event orchestration, S3 for storage, and SNS/SES for notifications. Delivered a highly scalable, infrastructure-free solution with minimal operational overhead and pay-per-use cost efficiency.
+          </p>
+          <div class="project-tech">
+            <span>AWS Lambda</span><span>API Gateway</span><span>EventBridge</span>
+            <span>S3</span><span>SNS/SES</span><span>Angular</span>
+          </div>
+          <div class="project-links">
+            <div class="project-scale"><i class="fas fa-server"></i> Serverless Architecture</div>
+            <div class="project-scale"><i class="fas fa-bolt"></i> Event-Driven Design</div>
+          </div>
+        </div>
+
+        <!-- 09 American Health & Safety -->
+        <div class="project-card glass-card" data-category="fullstack" data-aos="fade-up" data-aos-delay="300">
+          <div class="project-header">
+            <div class="project-icon ahs-icon"><i class="fas fa-folder-open"></i></div>
+            <div class="project-role-badge fullstack">Full Stack · SaaS</div>
+          </div>
+          <h3 class="project-title">American Health &amp; Safety — DMS</h3>
+          <p class="project-desc">
+            Multi-organisation document management platform handling policies, compliance rules, safety documentation, and employee records. Each organisation manages its own file and folder hierarchy with granular role-based access control. Built with a fully reusable, modular architecture and Stripe integration for subscription billing.
+          </p>
+          <div class="project-tech">
+            <span>Angular</span><span>Node.js</span><span>Express</span>
+            <span>MongoDB</span><span>Stripe</span>
+          </div>
+          <div class="project-links">
+            <div class="project-scale"><i class="fas fa-shield-halved"></i> Role-Based Access Control</div>
+            <div class="project-scale"><i class="fas fa-credit-card"></i> Stripe Integration</div>
+          </div>
+        </div>
+
+        <!-- 10 CAN (Angel Network) -->
+        <div class="project-card glass-card" data-category="fullstack" data-aos="fade-up" data-aos-delay="400">
+          <div class="project-header">
+            <div class="project-icon can-icon"><i class="fas fa-seedling"></i></div>
+            <div class="project-role-badge fullstack">Internal · Platform</div>
+          </div>
+          <h3 class="project-title">CAN — Angel Network Platform</h3>
+          <p class="project-desc">
+            Internal SmartData platform bridging entrepreneurs and investors. Founders post startup ideas and funding requests; interested investors initiate direct chats to explore opportunities. Designed to facilitate structured early-stage deal flow with a clean, post-based discovery experience and in-app messaging.
+          </p>
+          <div class="project-tech">
+            <span>React.js</span><span>Node.js</span><span>MongoDB</span>
+          </div>
+          <div class="project-links">
+            <div class="project-scale"><i class="fas fa-lightbulb"></i> Startup Idea Showcase</div>
+            <div class="project-scale"><i class="fas fa-comments"></i> Investor–Founder Chat</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ EXPERIENCE ══════════════ -->
+  <section class="experience section" id="experience">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">My Journey</span>
+        <h2 class="section-title">Experience &amp; <span class="gradient-text">Education</span></h2>
+        <p class="section-subtitle" id="exp-subtitle">4+ years of progressive growth across two healthcare-focused companies</p>
+      </div>
+
+      <div class="timeline-container">
+
+        <!-- Work Experience -->
+        <div class="timeline-column" data-aos="fade-right" data-aos-duration="800">
+          <h3 class="timeline-heading"><i class="fas fa-briefcase"></i> Work Experience</h3>
+
+          <div class="timeline">
+
+            <!-- Mindbowser -->
+            <div class="timeline-item">
+              <div class="timeline-dot current"></div>
+              <div class="timeline-content glass-card">
+                <div class="timeline-meta">
+                  <span class="timeline-date"><i class="fas fa-calendar"></i> Oct 2025 – Present</span>
+                  <span class="timeline-badge current-badge">Current</span>
+                </div>
+                <h4 class="timeline-role">Software Engineer — Full Stack</h4>
+                <h5 class="timeline-company"><i class="fas fa-building"></i> Mindbowser Inc</h5>
+                <p class="timeline-location"><i class="fas fa-map-marker-alt"></i> Pune, Maharashtra · On-site</p>
+                <p class="timeline-desc">
+                  Working as a <strong>Full Stack Developer</strong> in the Healthcare domain, building FHIR R4-compliant systems and Epic integrations. Responsible for API development, system optimization, and end-to-end feature delivery across MEAN &amp; MERN stacks.
+                </p>
+                <ul class="timeline-bullets">
+                  <li>FHIR (R4) &amp; Epic EHR integrations</li>
+                  <li>Healthcare API development &amp; debugging</li>
+                  <li>HL7 standards implementation</li>
+                  <li>System optimization &amp; performance tuning</li>
+                </ul>
+                <div class="timeline-skills">
+                  <span>React.js</span><span>Angular</span><span>Node.js</span>
+                  <span>FHIR R4</span><span>Epic EHR</span><span>HL7</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- SmartData Level III -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content glass-card">
+                <div class="timeline-meta">
+                  <span class="timeline-date"><i class="fas fa-calendar"></i> May 2024 – Oct 2025</span>
+                  <span class="timeline-badge" style="background:rgba(139,92,246,0.15);color:var(--accent-1);">Promoted</span>
+                </div>
+                <h4 class="timeline-role">Software Associate — Level III</h4>
+                <h5 class="timeline-company"><i class="fas fa-building"></i> SmartData Enterprises (I) Ltd.</h5>
+                <p class="timeline-location"><i class="fas fa-map-marker-alt"></i> Nagpur, Maharashtra · On-site</p>
+                <p class="timeline-desc">
+                  Promoted to <strong>Level III</strong> — architecting and delivering complex full-stack applications across healthcare, AI, real-time tracking, and social platforms. Led architecture decisions, mentored junior members, and drove cross-functional delivery.
+                </p>
+                <ul class="timeline-bullets">
+                  <li>Delivered 5+ client projects with 98% on-time completion</li>
+                  <li>Led team to cut app loading times by 40%</li>
+                  <li>Boosted user engagement by 30% via UI improvements</li>
+                  <li>Architected multi-tenant SaaS for aesthetic healthcare</li>
+                  <li>Integrated GPT-4 into an Australian healthcare portal</li>
+                </ul>
+                <div class="timeline-skills">
+                  <span>React.js</span><span>Node.js</span><span>MongoDB</span>
+                  <span>TypeScript</span><span>AWS</span><span>Docker</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- SmartData Level I -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content glass-card">
+                <div class="timeline-meta">
+                  <span class="timeline-date"><i class="fas fa-calendar"></i> May 2023 – Apr 2024</span>
+                  <span class="timeline-badge" style="background:rgba(139,92,246,0.15);color:var(--accent-1);">Promoted</span>
+                </div>
+                <h4 class="timeline-role">Software Associate — Level I</h4>
+                <h5 class="timeline-company"><i class="fas fa-building"></i> SmartData Enterprises (I) Ltd.</h5>
+                <p class="timeline-location"><i class="fas fa-map-marker-alt"></i> Nagpur, Maharashtra · On-site</p>
+                <p class="timeline-desc">
+                  Promoted after a year of consistent delivery. Took ownership of modules across multiple client projects, deepening expertise in MERN stack, REST APIs, and cloud integrations.
+                </p>
+                <div class="timeline-skills">
+                  <span>React.js</span><span>Node.js</span><span>Express</span>
+                  <span>MongoDB</span><span>REST APIs</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- SmartData Trainee -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content glass-card">
+                <div class="timeline-meta">
+                  <span class="timeline-date"><i class="fas fa-calendar"></i> Jul 2022 – Apr 2023</span>
+                </div>
+                <h4 class="timeline-role">Software Trainee Associate</h4>
+                <h5 class="timeline-company"><i class="fas fa-building"></i> SmartData Enterprises (I) Ltd.</h5>
+                <p class="timeline-location"><i class="fas fa-map-marker-alt"></i> Nagpur, Maharashtra · On-site</p>
+                <p class="timeline-desc">
+                  Started professional career post-MCA, applying academic knowledge to real-world client projects. Built the foundation in full-stack development, collaborative workflows, and agile delivery.
+                </p>
+                <div class="timeline-skills">
+                  <span>MongoDB</span><span>Express.js</span><span>React.js</span><span>Node.js</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Q.A.Penguine Intern -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content glass-card">
+                <div class="timeline-meta">
+                  <span class="timeline-date"><i class="fas fa-calendar"></i> Jan 2022 – Aug 2022</span>
+                </div>
+                <h4 class="timeline-role">Intern</h4>
+                <h5 class="timeline-company"><i class="fas fa-building"></i> Q.A.Penguine</h5>
+                <p class="timeline-location"><i class="fas fa-map-marker-alt"></i> Nagpur, Maharashtra</p>
+                <p class="timeline-desc">
+                  Internship during final MCA semester. Gained hands-on exposure to software development practices and industry workflows before transitioning into a full-time role.
+                </p>
+                <div class="timeline-skills">
+                  <span>Software Development</span><span>QA</span><span>Team Collaboration</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Education + Soft Skills -->
+        <div class="timeline-column" data-aos="fade-left" data-aos-duration="800">
+          <h3 class="timeline-heading"><i class="fas fa-graduation-cap"></i> Education</h3>
+
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot edu"></div>
+              <div class="timeline-content glass-card">
+                <div class="timeline-meta">
+                  <span class="timeline-date"><i class="fas fa-calendar"></i> Jan 2021 – Jun 2022</span>
+                </div>
+                <h4 class="timeline-role">Master of Computer Application</h4>
+                <h5 class="timeline-company"><i class="fas fa-university"></i> P. R. Pote (Patil) College of Engineering &amp; Management</h5>
+                <p class="timeline-location"><i class="fas fa-map-marker-alt"></i> Amravati, Maharashtra</p>
+                <p class="timeline-desc">
+                  Advanced studies in computer science, software engineering, and application development. Deepened expertise in system design, algorithms, and full-stack architectures.
+                </p>
+                <div class="timeline-skills">
+                  <span>MCA</span><span>Software Engineering</span><span>System Design</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-dot edu"></div>
+              <div class="timeline-content glass-card">
+                <div class="timeline-meta">
+                  <span class="timeline-date"><i class="fas fa-calendar"></i> Jun 2016 – Apr 2020</span>
+                </div>
+                <h4 class="timeline-role">Bachelor of Computer Application</h4>
+                <h5 class="timeline-company"><i class="fas fa-university"></i> College of Management and Computer Science</h5>
+                <p class="timeline-location"><i class="fas fa-map-marker-alt"></i> Yavatmal, Maharashtra</p>
+                <p class="timeline-desc">
+                  Foundation in computer science, programming languages, database management, and web technologies. Built the base for a strong engineering career.
+                </p>
+                <div class="timeline-skills">
+                  <span>BCA</span><span>Computer Science</span><span>Programming</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Soft Skills -->
+            <div class="soft-skills-card glass-card" data-aos="fade-up">
+              <h4><i class="fas fa-star"></i> Soft Skills</h4>
+              <div class="soft-skills-grid">
+                <div class="soft-skill"><i class="fas fa-comments"></i> Communication</div>
+                <div class="soft-skill"><i class="fas fa-puzzle-piece"></i> Problem-Solving</div>
+                <div class="soft-skill"><i class="fas fa-users"></i> Team Collaboration</div>
+                <div class="soft-skill"><i class="fas fa-shield-alt"></i> Ownership</div>
+                <div class="soft-skill"><i class="fas fa-clock"></i> Time Management</div>
+                <div class="soft-skill"><i class="fas fa-sync"></i> Adaptability</div>
+                <div class="soft-skill"><i class="fas fa-lightbulb"></i> Initiative</div>
+                <div class="soft-skill"><i class="fas fa-brain"></i> Learning Mindset</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ ACHIEVEMENTS ══════════════ -->
+  <section class="achievements section" id="achievements">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Impact Delivered</span>
+        <h2 class="section-title">Key <span class="gradient-text">Achievements</span></h2>
+        <p class="section-subtitle">Numbers that speak louder than words</p>
+      </div>
+
+      <div class="achievements-grid">
+
+        <div class="achievement-card glass-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="achievement-icon delivery-icon"><i class="fas fa-check-circle"></i></div>
+          <div class="achievement-number" data-count="98">0</div>
+          <div class="achievement-unit">%</div>
+          <h3 class="achievement-title">On-Time Delivery</h3>
+          <p class="achievement-desc">Consistent project delivery rate achieved in 2023</p>
+        </div>
+
+        <div class="achievement-card glass-card" data-aos="fade-up" data-aos-delay="120">
+          <div class="achievement-icon satisfaction-icon"><i class="fas fa-smile"></i></div>
+          <div class="achievement-number" data-count="25">0</div>
+          <div class="achievement-unit">%+</div>
+          <h3 class="achievement-title">Customer Satisfaction</h3>
+          <p class="achievement-desc">Boost achieved at SmartData Enterprises</p>
+        </div>
+
+        <div class="achievement-card glass-card" data-aos="fade-up" data-aos-delay="240">
+          <div class="achievement-icon engagement-icon"><i class="fas fa-chart-line"></i></div>
+          <div class="achievement-number" data-count="30">0</div>
+          <div class="achievement-unit">%+</div>
+          <h3 class="achievement-title">User Engagement</h3>
+          <p class="achievement-desc">Growth via targeted UI improvements</p>
+        </div>
+
+        <div class="achievement-card glass-card" data-aos="fade-up" data-aos-delay="360">
+          <div class="achievement-icon speed-icon"><i class="fas fa-tachometer-alt"></i></div>
+          <div class="achievement-number" data-count="40">0</div>
+          <div class="achievement-unit">%-</div>
+          <h3 class="achievement-title">Load Time Reduction</h3>
+          <p class="achievement-desc">Led optimisation cutting app load time by 40%</p>
+        </div>
+
+        <div class="achievement-card glass-card" data-aos="fade-up" data-aos-delay="480">
+          <div class="achievement-icon exp-icon"><i class="fas fa-calendar-alt"></i></div>
+          <div class="achievement-number" data-count="4" id="exp-counter">0</div>
+          <div class="achievement-unit">+</div>
+          <h3 class="achievement-title">Years Experience</h3>
+          <p class="achievement-desc">Progressive growth across SmartData &amp; Mindbowser</p>
+        </div>
+
+        <div class="achievement-card glass-card" data-aos="fade-up" data-aos-delay="600">
+          <div class="achievement-icon project-icon"><i class="fas fa-layer-group"></i></div>
+          <div class="achievement-number" data-count="5">0</div>
+          <div class="achievement-unit">+</div>
+          <h3 class="achievement-title">Major Projects</h3>
+          <p class="achievement-desc">Healthcare, AI, tracking &amp; social platforms</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ CONTACT ══════════════ -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+        <p class="section-subtitle">Have a project in mind or an opportunity? I'd love to hear from you.</p>
+      </div>
+
+      <div class="contact-centered" data-aos="fade-up" data-aos-duration="800">
+        <h3 class="contact-heading">Contact Information</h3>
+        <p class="contact-subtext">
+          Feel free to reach out through any of the channels below.
+          I typically respond within 24 hours.
+        </p>
+
+        <div class="contact-items-grid">
+          <a href="mailto:akashvvarma@gmail.com" class="contact-item glass-card">
+            <div class="contact-item-icon email-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <span class="contact-item-label">Email</span>
+              <span class="contact-item-value">akashvvarma@gmail.com</span>
+            </div>
+            <i class="fas fa-arrow-right contact-arrow"></i>
+          </a>
+
+          <a href="tel:+919175548071" class="contact-item glass-card">
+            <div class="contact-item-icon phone-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <span class="contact-item-label">Phone</span>
+              <span class="contact-item-value">+91 9175548071</span>
+            </div>
+            <i class="fas fa-arrow-right contact-arrow"></i>
+          </a>
+
+          <a href="https://www.linkedin.com/in/akash-varma-628698213/" target="_blank" rel="noopener" class="contact-item glass-card">
+            <div class="contact-item-icon linkedin-icon"><i class="fab fa-linkedin-in"></i></div>
+            <div>
+              <span class="contact-item-label">LinkedIn</span>
+              <span class="contact-item-value">linkedin.com/in/akash-varma-628698213</span>
+            </div>
+            <i class="fas fa-arrow-right contact-arrow"></i>
+          </a>
+
+          <div class="contact-item glass-card">
+            <div class="contact-item-icon location-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <span class="contact-item-label">Location</span>
+              <span class="contact-item-value">Pune, Maharashtra, India</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="availability-badge">
+          <span class="avail-dot"></span>
+          Open to exciting opportunities &amp; collaborations
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ FOOTER ══════════════ -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo">
+            <span class="logo-bracket">&lt;</span>AV<span class="logo-bracket">/&gt;</span>
+          </a>
+          <p>Full Stack Developer crafting scalable MERN &amp; MEAN applications that make a real difference.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Connect</h4>
+          <div class="footer-social">
+            <a href="https://www.linkedin.com/in/akash-varma-628698213/" target="_blank" rel="noopener" class="footer-social-link" aria-label="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="mailto:akashvvarma@gmail.com" class="footer-social-link" aria-label="Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+            <a href="tel:+919175548071" class="footer-social-link" aria-label="Phone">
+              <i class="fas fa-phone"></i>
+            </a>
+          </div>
+          <p class="footer-email">akashvvarma@gmail.com</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Akash Varma. Crafted with <i class="fas fa-heart" style="color:#e25555"></i> and passion.</p>
+        <a href="#home" class="back-to-top" id="backToTop">
+          <i class="fas fa-arrow-up"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <!-- Main Script -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
